@@ -29,8 +29,6 @@ Estudiante de 5.º año de **Ingeniería Informática** en la **Universidad Naci
 #### 🚀 Proyectos Destacados
 * **LogiTrack:** Backend distribuido basado en microservicios (Java 25, Spring Boot, MySQL 8.4, Flyway y Docker Compose) con pruebas de integración mediante Testcontainers.
 * **AgroJujuy:** Plataforma web mobile-first con accesibilidad WCAG 2.1 AA, optimizada para conectividad rural 3G de bajo ancho de banda, que conecta productores agrícolas con ingenieros agrónomos (CIAPAJ).
-* **Motor de Búsqueda e Indexación Documental:** Indexador local multiformato y buscador implementado en Java con Apache Lucene y Apache Tika.
-* **Sistemas Concurrentes y Simulación:** Soluciones de sincronización de hilos en Java (`Semaphore`, monitores) y modelos de simulación estocástica.
 
 ---
 
